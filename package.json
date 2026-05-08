@@ -1,0 +1,11 @@
+{
+  "name": "insam-card-news-maker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node -e \"console.log('정적 웹앱이라 별도 빌드가 필요하지 않습니다. index.html을 그대로 사용하세요.')\"",
+    "preview": "node server.js"
+  }
+}
