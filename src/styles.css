@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.ginseng-pattern {
+  background-image:
+    radial-gradient(circle at 18% 20%, rgba(169, 111, 37, 0.12) 0 7px, transparent 8px),
+    radial-gradient(circle at 82% 78%, rgba(91, 56, 32, 0.10) 0 9px, transparent 10px),
+    repeating-linear-gradient(35deg, transparent 0 58px, rgba(122, 71, 28, 0.08) 59px 61px, transparent 62px 118px),
+    url("data:image/svg+xml,%3Csvg width='220' height='220' viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%239a6a24' stroke-width='5' stroke-linecap='round' stroke-opacity='.18'%3E%3Cpath d='M110 32 C96 56 99 82 113 105 C129 132 125 157 108 188'/%3E%3Cpath d='M112 104 C86 111 69 130 58 158'/%3E%3Cpath d='M118 116 C145 122 162 143 171 170'/%3E%3Cpath d='M105 55 C82 45 61 49 42 66'/%3E%3Cpath d='M116 56 C140 43 162 47 181 66'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 260px 260px, 320px 320px, 180px 180px, 260px 260px;
+}
+
+.preview-frame {
+  --preview-scale: 0.31;
+  width: calc(1080px * var(--preview-scale));
+  height: calc(1350px * var(--preview-scale));
+  flex: 0 0 auto;
+}
+
+.preview-card-scale {
+  width: 1080px;
+  height: 1350px;
+  transform: scale(var(--preview-scale));
+  transform-origin: top left;
+}
+
+@media (min-width: 640px) {
+  .preview-frame {
+    --preview-scale: 0.42;
+  }
+}
+
+@media (min-width: 768px) {
+  .preview-frame {
+    --preview-scale: 0.52;
+  }
+}
+
+@media (min-width: 1280px) {
+  .preview-frame {
+    --preview-scale: 0.58;
+  }
+}
